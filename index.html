@@ -14,7 +14,7 @@
 </head>
 <body>
     <h1>🛡️ ¿Ha sido filtrado tu email?</h1>
-    <p>Introduce tu correo para verificar brechas de seguridad conocidas.</p>
+    <p>Demostración: los resultados son simulados y no consultan filtraciones reales.</p>
     <input type="email" id="email" placeholder="ejemplo@correo.com">
     <button onclick="checkLeak()">Verificar ahora</button>
     <div id="result"></div>
@@ -31,10 +31,10 @@
             setTimeout(() => {
                 if(email.includes("test")) {
                     resultDiv.className = "danger";
-                    resultDiv.innerHTML = "⚠️ ¡ALERTA! Este correo aparece en 3 filtraciones masivas.";
+                    resultDiv.innerHTML = "⚠️ Ejemplo de alerta: así se vería un correo filtrado (resultado simulado).";
                 } else {
                     resultDiv.className = "safe";
-                    resultDiv.innerHTML = "✅ No se han encontrado brechas para este correo. ¡Buen trabajo!";
+                    resultDiv.innerHTML = "✅ Ejemplo sin filtraciones (resultado simulado). Comprueba tu correo real en haveibeenpwned.com.";
                 }
             }, 1500);
         }
